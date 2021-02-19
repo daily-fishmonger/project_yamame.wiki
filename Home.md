@@ -20,21 +20,11 @@
 ## ストーリー
 魚屋のおじさんがある軌跡に沿って放ってくるヤマメをクロアシネコが食べに行く
 
-## 画面構成
-### [START画面](https://github.com/shinonome-inc/project_yamame/issues/2)
-<img src="https://user-images.githubusercontent.com/28529274/108503076-1f25ed80-72f7-11eb-91dc-52d789a63811.png" width="160">
+## [画面構成](https://github.com/daily-fishmonger/project_yamame/issues/6)
 
-### [PLAYING画面](https://github.com/shinonome-inc/project_yamame/issues/3)
-<img src="https://user-images.githubusercontent.com/28529274/108503269-6d3af100-72f7-11eb-91bb-65bcafc4e2c4.png" width="160">
-
-### PAUSEモーダル
-<img src="https://user-images.githubusercontent.com/28529274/108503382-a5423400-72f7-11eb-8af0-6df85422a7f1.png" width="160">
-
-### [RESULT画面](https://github.com/shinonome-inc/project_yamame/issues/4)
-- スコアを反映したSNS共有用のOGP画像反映予定
-- Loading表示予定
-
-<img src="https://user-images.githubusercontent.com/28529274/108503507-d7ec2c80-72f7-11eb-95fe-391c80e475a4.png" width="160">
+|画面遷移図|LOADING画面|START画面|PLAYING画面|PAUSEモーダル|RESULT画面|
+|---|---|---|---|---|---|
+|<img src="https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/436259/8b952047-ca61-b1a3-022e-c6e8ab81ebe9.png" width="500">|<img src="https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/436259/92bba3b6-2e26-cb03-b54d-56f5f60e4ae0.png" width="160">|<img src="https://user-images.githubusercontent.com/28529274/108503076-1f25ed80-72f7-11eb-91dc-52d789a63811.png" width="160">|<img src="https://user-images.githubusercontent.com/28529274/108503269-6d3af100-72f7-11eb-91bb-65bcafc4e2c4.png" width="160">|<img src="https://user-images.githubusercontent.com/28529274/108503382-a5423400-72f7-11eb-8af0-6df85422a7f1.png" width="160">|<img src="https://user-images.githubusercontent.com/28529274/108503507-d7ec2c80-72f7-11eb-95fe-391c80e475a4.png" width="160">|
 
 ## 機能要件
 ### 操作方法
