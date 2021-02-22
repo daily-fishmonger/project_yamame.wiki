@@ -60,7 +60,7 @@
 | 項目 | 内容 |
 |:-:|:-:|
 | テーマカラー | #96C3ED |
-| [ロゴ](https://github.com/daily-fishmonger/project_yamame/issues/3) | 作成中 |
+| ロゴ | [作成中](https://github.com/daily-fishmonger/project_yamame/issues/3) |
 | フォント | [DotGothic16](https://github.com/daily-fishmonger/project_yamame/issues/7) |
 
 ### ホスト先
