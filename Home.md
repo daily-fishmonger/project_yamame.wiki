@@ -61,6 +61,7 @@
 |:-:|:-:|
 | テーマカラー | #96C3ED |
 | [ロゴ](https://github.com/daily-fishmonger/project_yamame/issues/3) | 作成中 |
+| フォント | 検討中 |
 
 ### ホスト先
 **Netlify**
