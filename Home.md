@@ -61,7 +61,7 @@
 |:-:|:-:|
 | テーマカラー | #96C3ED |
 | [ロゴ](https://github.com/daily-fishmonger/project_yamame/issues/3) | 作成中 |
-| フォント | 検討中 |
+| フォント | [DotGothic16](https://github.com/daily-fishmonger/project_yamame/issues/7) |
 
 ### ホスト先
 **Netlify**
